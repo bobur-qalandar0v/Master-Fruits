@@ -1,0 +1,206 @@
+.login_wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  padding: 80px 0;
+
+  .login {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 38, 3, 0.14);
+    width: 591px;
+
+    h1 {
+      margin-bottom: 30px;
+      font-size: 28px;
+      text-align: center;
+      font-weight: bold;
+      color: #222;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      background: white;
+      outline: none;
+      transition: border 0.3s ease;
+
+      &:focus {
+        border: 1px solid #008c4c;
+        background: #fff;
+      }
+    }
+
+    .input_password {
+      position: relative;
+      width: 100%;
+      margin-top: 15px;
+
+      input {
+        padding-right: 40px;
+      }
+
+      .icon {
+        position: absolute;
+        top: 50%;
+        right: 12px;
+        transform: translateY(-50%);
+        cursor: pointer;
+        svg {
+          display: block;
+        }
+
+        &.with-slash::after {
+          content: "";
+          position: absolute;
+          top: 6px;
+          left: -1px;
+          width: 110%;
+          height: 2px;
+          background-color: #1a1a1a;
+          border-radius: 4px;
+          transform: rotate(45deg);
+          transform-origin: center;
+        }
+      }
+
+      .icon1 {
+        position: absolute;
+        top: 50%;
+        right: 12px;
+        transform: translateY(-50%);
+        cursor: pointer;
+        svg {
+          display: block;
+        }
+
+        &.with-slash1::after {
+          content: "";
+          position: absolute;
+          top: 6px;
+          left: -1px;
+          width: 110%;
+          height: 2px;
+          background-color: #1a1a1a;
+          border-radius: 4px;
+          transform: rotate(45deg);
+          transform-origin: center;
+        }
+      }
+      .icon2 {
+        position: absolute;
+        top: 50%;
+        right: 12px;
+        transform: translateY(-50%);
+        cursor: pointer;
+        svg {
+          display: block;
+        }
+
+        &.with-slash2::after {
+          content: "";
+          position: absolute;
+          top: 6px;
+          left: -1px;
+          width: 110%;
+          height: 2px;
+          background-color: #1a1a1a;
+          border-radius: 4px;
+          transform: rotate(45deg);
+          transform-origin: center;
+        }
+      }
+    }
+  }
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  &_form {
+    // position: absolute;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    > label {
+      white-space: nowrap;
+      color: #666666;
+      cursor: pointer;
+    }
+  }
+}
+.forgot {
+  color: #666666;
+  font-size: 14px;
+}
+.login-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  background-color: #2da884;
+}
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 5px;
+  &_item {
+    color: #666666;
+  }
+  &_cursor {
+    cursor: pointer;
+  }
+}
+
+.google {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+
+  &_wrap {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    border: 1px solid #e7e7e7;
+    width: 60%;
+    padding: 14px;
+    border-radius: 8px;
+
+    > p {
+      width: 100%;
+      text-align: center;
+      font-weight: 500;
+      font-size: 16px;
+    }
+  }
+}
+.hrr {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 28px;
+  > p {
+    color: #666666;
+  }
+}
+.hr {
+  width: 100%;
+  height: 1px;
+  background-color: gainsboro;
+}

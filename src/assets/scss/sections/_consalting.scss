@@ -1,0 +1,120 @@
+.consalting {
+  &-nav {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-top: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e6e6e6;
+  }
+
+  .nav-content {
+    width: 737px;
+    > p {
+      font-size: 18px;
+      line-height: 150%;
+      font-weight: 400;
+      color: #525560;
+    }
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 30px;
+
+    .links-left,
+    .links-right {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .consalting-links {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 150%;
+      color: #1a1a1a;
+
+      &:hover {
+        color: $main-color;
+      }
+    }
+  }
+
+  .main-title {
+    text-align: center;
+    color: #232a42;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 72px;
+    margin: 50px 0 0 0;
+  }
+
+  .card-item-left,
+  .card-item-right {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    height: 360px;
+    padding: 50px 0;
+    border-bottom: 1px solid #e6e6e6;
+
+    .left-img,
+    .right-img {
+      width: 260px;
+      object-fit: cover;
+    }
+
+    .left-title,
+    .right-title {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+
+      > h1 {
+        font-size: 34px;
+        font-weight: 600;
+        line-height: 120%;
+        color: #1a1a1a;
+      }
+
+      > p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 150%;
+        color: #666666;
+      }
+    }
+
+    .left-more-info,
+    .right-more-info {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 150%;
+      color: #666666;
+    }
+  }
+
+  .main-links {
+    font-size: 16px;
+    font-weight: 600;
+    color: $main-color;
+  }
+
+  .request-btn-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+
+    > button {
+      background-color: $main-color;
+      color: white;
+      text-transform: uppercase;
+      padding: 20px 40px;
+      border-radius: 45px;
+    }
+  }
+}
