@@ -1,8 +1,4 @@
 import React, { useState } from "react";
-// import SwiperOur from "./swiper";
-// import Limanade from "../../assets/icon/limanade";
-// import "../../../public/Limanade.png";
-// import "../../../public/Tree.png";
 import { Link } from "react-router-dom";
 import AgritourismSwiper from "../Agritourism/AgritourismSwiper";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
@@ -47,7 +43,7 @@ function OurFarmPage() {
                   alt={contents[activeFruit].title}
                 />
               </div>
-              <div className="text">
+              <div className="mouseenter-text">
                 <h1>{contents[activeFruit].title}</h1>
                 <span>
                   Our two-hectare raspberry fields are home to the Polka variety
@@ -60,6 +56,25 @@ function OurFarmPage() {
                   strategies to minimize pesticide use. Explore our online
                   store to enjoy the harvest year-round.
                 </span>
+                {contents[activeFruit].title === "Farm Shop & Online Store" ||
+                contents[activeFruit].title === "Agritourism" ? (
+                  <button className="shopnow-btn">
+                    Shop Now{" "}
+                    <p className="shopnow-icon">
+                      <FooterArrowIcon color="white" />
+                    </p>
+                  </button>
+                ) : (
+                  <div className="buttons">
+                    <button className="shopnow-btn">
+                      Shop Now{" "}
+                      <p className="shopnow-icon">
+                        <FooterArrowIcon color="white" />
+                      </p>
+                    </button>
+                    <button className="recipe">Recipe</button>
+                  </div>
+                )}
               </div>
             </div>
           </div>

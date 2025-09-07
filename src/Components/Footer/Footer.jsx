@@ -17,11 +17,7 @@ function Footer() {
             <div className="footer-top">
               <div className="footer-logo">
                 <a href="#">
-                  <img
-                    className="footer-logo-img"
-                    src="./Logo.png"
-                    alt="LOGO"
-                  />
+                  <img className="footer-logo-img" src="/Logo.png" alt="LOGO" />
                 </a>
                 <p className="logo-text">
                   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi
@@ -92,7 +88,7 @@ function Footer() {
               <div className="line">
                 <button className="arrow-btn">
                   <div className="btn-icon">
-                    <FooterArrowIcon />
+                    <FooterArrowIcon color="white" />
                   </div>
                 </button>
               </div>

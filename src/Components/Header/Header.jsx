@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import HeaderLocationIcon from "../../assets/icons/HeaderLocationIcon";
 import HeaderDropdownIcon from "../../assets/icons/HeaderDropdownIcon";
 import HeaderSolarDashboardIcon from "../../assets/icons/HeaderSolarDashboardIcon";
@@ -6,6 +6,8 @@ import { Link, useNavigate } from "react-router-dom";
 
 function Header() {
   const navigate = useNavigate();
+
+  const [activeDropdown, setActiveDropdown] = useState(null);
 
   const handleSignIn = () => {
     navigate("/login");
@@ -45,33 +47,149 @@ function Header() {
               </Link>
               <div className="header-nav__wrap">
                 <nav className="header-nav__item">
-                  <Link to="/" className="nav-links home-link">
+                  <Link to="/" className="nav-links">
                     Home
                   </Link>
-                  <a className="nav-links" href="#">
-                    Our consulting
-                    <span>
-                      <HeaderDropdownIcon />
-                    </span>
-                  </a>
-                  <a className="nav-links" href="#">
+                  <div
+                    className="dropdown-wrapper"
+                    onMouseEnter={() => setActiveDropdown("consulting")}
+                    onMouseLeave={() => setActiveDropdown(null)}
+                  >
+                    <Link
+                      to="/consulting"
+                      className="nav-links"
+                      onClick={() => setActiveDropdown(null)}
+                    >
+                      Our consulting
+                      <span>
+                        <HeaderDropdownIcon />
+                      </span>
+                    </Link>
+                    <div
+                      className={`our-consulting-dropdown ${
+                        activeDropdown === "consulting" ? "show" : ""
+                      }`}
+                    >
+                      <Link to="/consulting" className="dropdown-links">
+                        Feasibility Assessments
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Farm & Facility Design
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Investment Due Diligence
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Market & Industry Research
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Local Food System planning
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Agritourism
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Environmental Safeguarding Strategies
+                      </Link>
+                      <Link to="/consulting" className="dropdown-links">
+                        Educational Programs & Workshops
+                      </Link>
+                      <p className="line"></p>
+                      <Link to="/online-shop" className="dropdown-links">
+                        Portfolio
+                      </Link>
+                      <Link to="/library" className="dropdown-links">
+                        Library
+                      </Link>
+                    </div>
+                  </div>
+                  <Link to="/online-shop" className="nav-links">
                     Online shop
-                  </a>
-                  <a className="nav-links" href="#">
-                    Our Farm
-                    <HeaderDropdownIcon />
-                  </a>
-                  <a className="nav-links" href="#">
-                    Sustainability
-                    <HeaderDropdownIcon />
-                  </a>
-                  <a className="nav-links" href="#">
+                  </Link>
+                  <div
+                    className="dropdown-wrapper"
+                    onMouseEnter={() => setActiveDropdown("our-farm")}
+                    onMouseLeave={() => setActiveDropdown(null)}
+                  >
+                    <Link to="/our-farm" className="nav-links">
+                      Our Farm
+                      <HeaderDropdownIcon />
+                    </Link>
+                    <div
+                      className={`our-farm-dropdown ${
+                        activeDropdown === "our-farm" ? "show" : ""
+                      }`}
+                    >
+                      <Link to="/agritourism" className="dropdown-links">
+                        Agritourism
+                      </Link>
+                      <Link to="/our-story" className="dropdown-links">
+                        Our Story
+                      </Link>
+                    </div>
+                  </div>
+                  <div
+                    className="dropdown-wrapper"
+                    onMouseEnter={() => setActiveDropdown("sustainability")}
+                    onMouseLeave={() => setActiveDropdown(null)}
+                  >
+                    <Link to="/sustainability" className="nav-links">
+                      Sustainability
+                      <HeaderDropdownIcon />
+                    </Link>
+                    <div
+                      className={`sustainability-dropdown ${
+                        activeDropdown === "sustainability" ? "show" : ""
+                      }`}
+                    >
+                      <Link
+                        to="/sustainability/water-usage"
+                        className="dropdown-links"
+                      >
+                        Water Usage
+                      </Link>
+                      <Link
+                        to="/sustainability/solar-energy"
+                        className="dropdown-links"
+                      >
+                        Solar Energy
+                      </Link>
+                      <Link
+                        to="/sustainability/technology"
+                        className="dropdown-links"
+                      >
+                        Precision Technology
+                      </Link>
+                      <Link
+                        to="/sustainability/climate"
+                        className="dropdown-links"
+                      >
+                        Climate Change
+                      </Link>
+                      <Link
+                        to="/sustainability/accountability"
+                        className="dropdown-links"
+                      >
+                        Accountability
+                      </Link>
+                      <Link
+                        to="/sustainability/soil-health"
+                        className="dropdown-links"
+                      >
+                        Soil Health
+                      </Link>
+                      <Link to="/sustainability" className="dropdown-links">
+                        Our Code of Conduct
+                      </Link>
+                    </div>
+                  </div>
+                  <Link to="/blog" className="nav-links">
                     Blogs
-                  </a>
-                  <a className="nav-links" href="#">
+                  </Link>
+                  <Link to="#" className="nav-links">
                     About Us
-                  </a>
-                  <Link to="/contact-us" className="nav-links" href="#">
+                  </Link>
+                  <Link to="/contact-us" className="nav-links">
                     Contact Us
                   </Link>
                 </nav>
@@ -90,29 +208,6 @@ function Header() {
             </div>
           </div>
         </div>
-        {/* <div className="header-bottom">
-          <div className="backimg-wrap">
-            <img className="backimg" src="/backimg.jpg" alt="backimg" />
-          </div>
-          <div className="container">
-            <div className="header-bottom__wrap">
-              <span style={{ display: "flex", alignItems: "center" }}>
-                <HomeIcon />
-              </span>
-              <p
-                style={{
-                  fontSize: "20px",
-                  color: "#666666",
-                  display: "flex",
-                  alignItems: "center",
-                }}
-              >
-                {"> "}
-              </p>
-              <p className="show-linkname">Contact Us</p>
-            </div>
-          </div>
-        </div> */}
       </header>
     </>
   );

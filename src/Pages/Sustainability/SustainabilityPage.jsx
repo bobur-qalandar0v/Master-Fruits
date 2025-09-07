@@ -1,10 +1,29 @@
 import React from "react";
 import PlayVideoIcon from "../../assets/icons/PlayVideoIcon";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
+import { Link } from "react-router-dom";
 
 function SustainabilityPage() {
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <>
+      <div className="header-bottom">
+        <div className="backimg-wrap">
+          <div className="header-bottom__wrap">
+            <div className="container">
+              <div className="content-wrap-bottom">
+                <h1 className="recipes-header-title">Sustainability</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div className="container">
         <div className="sustain_wrap">
           <div className="sustain">
@@ -15,7 +34,7 @@ function SustainabilityPage() {
                     Promoting Land Sustainability <br /> and Stewardship
                   </h2>
                   <button className="play-btn">
-                    <PlayVideoIcon />
+                    <PlayVideoIcon color="white" width="20px" height="24px" />
                   </button>
                 </div>
               </div>
@@ -33,18 +52,31 @@ function SustainabilityPage() {
             </div>
             <div className="sustain_right">
               <h3>Sustainability</h3>
-              <span>Water Usage</span>
-              <span>Solar Energy</span>
-              <span>Precision Technology</span>
-              <span>Climate Change</span>
-              <span>Accountability</span>
-              <span>Soil Health</span>
-              <span>Our Code of Conduct</span>
-              {/* <div className="hr"></div> */}
+              <span onClick={() => scrollToSection("water-usage")}>
+                Water Usage
+              </span>
+              <span onClick={() => scrollToSection("solar-energy")}>
+                Solar Energy
+              </span>
+              <span onClick={() => scrollToSection("precision-tech")}>
+                Precision Technology
+              </span>
+              <span onClick={() => scrollToSection("climate-change")}>
+                Climate Change
+              </span>
+              <span onClick={() => scrollToSection("account")}>
+                Accountability
+              </span>
+              <span onClick={() => scrollToSection("soil-health")}>
+                Soil Health
+              </span>
+              <span onClick={() => scrollToSection("our-code")}>
+                Our Code of Conduct
+              </span>
               <hr />
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="water-usage">
             <div className="water_use-left">
               <h1>Limiting water use</h1>
               <p>
@@ -57,18 +89,21 @@ function SustainabilityPage() {
                 policymakers implement tailored water management strategies that
                 balance food security with environmental stewardship.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/water-usage"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
             <div className="water_use-right">
               <img src="/upickservice.png" alt="img" />
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="solar-energy">
             <div className="water_use-right">
               <img src="/dala.png" alt="img" />
             </div>
@@ -85,15 +120,18 @@ function SustainabilityPage() {
                 systems to advance both efficiency and environmental
                 stewardship.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/solar-energy"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="pricision-tech">
             <div className="water_use-left">
               <h1>Precision Technology</h1>
               <p>
@@ -109,18 +147,21 @@ function SustainabilityPage() {
                 increase profitability but also promote sustainable,
                 climate-smart farming practices.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/technology"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
             <div className="water_use-right">
               <img src="/kapalak.png" alt="img" />
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="climate-change">
             <div className="water_use-right">
               <img src="/dala.png" alt="img" />
             </div>
@@ -137,15 +178,18 @@ function SustainabilityPage() {
                 farmers and partners adapt to the realities of a changing
                 climate—ensuring long-term sustainability and productivity.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/climate"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="account">
             <div className="water_use-left">
               <h1>Accountability</h1>
               <p>
@@ -157,18 +201,21 @@ function SustainabilityPage() {
                 with evolving standards, and leading by example in responsible
                 agriculture.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/accountability"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
             <div className="water_use-right">
               <img src="/kapalak.png" alt="img" />
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="soil-health">
             <div className="water_use-right">
               <img src="/dala.png" alt="img" />
             </div>
@@ -183,15 +230,18 @@ function SustainabilityPage() {
                 degradation, and contribute to a healthier planet for future
                 generations.
               </p>
-              <button className="read-more-btn-sustian">
+              <Link
+                to="/sustainability/soil-health"
+                className="read-more-btn-sustian"
+              >
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
-              </button>
+              </Link>
             </div>
           </div>
-          <div className="water_use">
+          <div className="water_use" id="our-code">
             <div className="water_use-left">
               <h1>Our Code of Conduct</h1>
               <p>
@@ -205,7 +255,7 @@ function SustainabilityPage() {
               <button className="read-more-btn-sustian">
                 Read more{" "}
                 <p className="read-more-icon-sustian">
-                  <FooterArrowIcon />
+                  <FooterArrowIcon color="white" />
                 </p>
               </button>
             </div>

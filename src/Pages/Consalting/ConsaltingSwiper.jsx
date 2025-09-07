@@ -3,52 +3,43 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
-
-const data = [
-  {
-    name: "Shakhnoza Sayfudinova",
-    role: "Founder & General Director",
-    img: "/OurTeam1.jpg",
-  },
-  {
-    name: "Umid Sayfudinov",
-    role: "Executive Director & Agriculture advisor",
-    img: "/OurTeam2.jpg",
-  },
-  {
-    name: "Timothy Mitchell (USA)",
-    role: "Consultant - Agriculture systems",
-    img: "/OurTeamEmpty.png",
-  },
-  {
-    name: "Ryan Andrews (USA)",
-    role: "Controlled irrigation system engineer",
-    img: "/OurTeamEmpty.png",
-  },
-];
+import { ourteam } from "../../constants/data";
+import PrevIcon from "../../assets/icons/PrevIcon";
+import NextIcon from "../../assets/icons/NextIcon";
 
 const ConsultingSwiper = () => {
   return (
-    <div className="my-swiper">
-      {/* <Swiper
+    <>
+      <Swiper
+        className="our-team-swiper"
         modules={[Navigation]}
-        navigation
+        navigation={{
+          nextEl: ".custom-next",
+          prevEl: ".custom-prev",
+        }}
         slidesPerView={4}
-        slidesPerGroup={1}
-        spaceBetween={20}
-        loop={false}
+        watchSlidesProgress={true}
+        spaceBetween={40}
       >
-        {data.map((item, idx) => (
-          <SwiperSlide key={idx}>
+        {ourteam.map((item, idx) => (
+          <SwiperSlide key={idx} className="our-team-swiperslide">
             <div className="card">
-              <img src={item.img} alt={item.name} />
-              <h3>{item.name}</h3>
-              <p>{item.role}</p>
+              <img className="card-img" src={item.img} alt={item.name} />
+              <div className="content-wrap">
+                <h3 className="card-title">{item.name}</h3>
+                <p className="card-subtitle">{item.role}</p>
+              </div>
             </div>
           </SwiperSlide>
         ))}
-      </Swiper> */}
-    </div>
+      </Swiper>
+      <button className="custom-prev">
+        <PrevIcon style={{ transform: "rotate(180deg)" }} />
+      </button>
+      <button className="custom-next">
+        <NextIcon />
+      </button>
+    </>
   );
 };
 

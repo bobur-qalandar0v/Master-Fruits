@@ -13,6 +13,8 @@ import PlayVideoIcon from "../../assets/icons/PlayVideoIcon";
 
 import "swiper/css";
 import "swiper/css/navigation";
+import VideoCorusel from "./VideoCorusel";
+import OurPartners from "./OurPartners";
 
 function HomePage() {
   const [current, setCurrent] = useState(0);
@@ -25,7 +27,6 @@ function HomePage() {
     setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
   };
 
-  const { thumbnail, title, subtitle } = slides[current];
   return (
     <section className="home">
       <div className="home-wrap">
@@ -99,7 +100,7 @@ function HomePage() {
                   );
                 })}
               </div>
-              <Link to="/consalting" className="read-more-btn">
+              <Link to="/consulting" className="read-more-btn">
                 Read more{" "}
                 <span className="read-more-icon">
                   <FooterArrowIcon color="white" />
@@ -255,31 +256,12 @@ function HomePage() {
           </div>
         </div>
 
-        <div className="container">
-          <div className="video-carousel">
-            <button className="arrow left" onClick={prevSlide}>
-              &#8249;
-            </button>
-
-            <div
-              className="video-slide"
-              style={{ backgroundImage: `url(${thumbnail})` }}
-            >
-              <div className="overlay">
-                <h2>{title}</h2>
-                <p>{subtitle}</p>
-                <button className="play-btn">
-                  <PlayVideoIcon color="white" width="20px" height="24px" />
-                </button>
-              </div>
-            </div>
-
-            <button className="arrow right" onClick={nextSlide}>
-              &#8250;
-            </button>
-          </div>
+        <div className="video-player">
+          <VideoCorusel />
         </div>
-        <div className="container">{/* <FAQ /> */}</div>
+
+        {/* our partners */}
+        <OurPartners />
       </div>
     </section>
   );

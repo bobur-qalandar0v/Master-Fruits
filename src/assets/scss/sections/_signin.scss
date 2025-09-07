@@ -151,16 +151,23 @@
   margin-top: 20px;
   background-color: #2da884;
 }
-.text {
+.already-text {
+  margin-top: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 20px;
   gap: 5px;
+  padding: 0;
+
   &_item {
+    margin: 0;
+    padding: 0;
     color: #666666;
   }
+
   &_cursor {
+    margin: 0;
+    padding: 0;
     cursor: pointer;
   }
 }
@@ -182,6 +189,8 @@
     border-radius: 8px;
 
     > p {
+      margin: 0;
+      padding: 0;
       width: 100%;
       text-align: center;
       font-weight: 500;
@@ -195,7 +204,10 @@
   gap: 10px;
   width: 100%;
   margin-bottom: 28px;
+
   > p {
+    margin: 0;
+    padding: 0;
     color: #666666;
   }
 }
@@ -203,4 +215,158 @@
   width: 100%;
   height: 1px;
   background-color: gainsboro;
+}
+
+.forgot-password {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &-wrap {
+    margin: 100px 0;
+    width: 650px;
+    // height: 480px;
+    padding: 60px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0px 16px 48px 0px #0e6b1514;
+  }
+
+  &-title {
+    font-weight: 400;
+    font-size: 45px;
+    line-height: 52px;
+    color: $main-color;
+  }
+
+  &-subtitle {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #828282;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    // gap: 20px;
+
+    .email-label {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 20px;
+      color: $main-color;
+    }
+
+    .code-input {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      padding-left: 30px;
+      color: $main-color;
+      width: 84px;
+      height: 76px;
+      border-radius: 4px;
+      outline: none;
+      border: 1px solid #9badca;
+
+      &:focus {
+        border: 1px solid $main-color;
+      }
+
+      &.error {
+        border: 1px solid red;
+      }
+    }
+
+    .input-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .email-input {
+      height: 56px;
+      border-radius: 6px;
+      border: 1px solid #9badca;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 24px;
+      padding-left: 12px;
+      outline: none;
+
+      &:focus {
+        border: 1px solid $main-color;
+      }
+    }
+
+    .warning-message {
+      margin-top: 4px;
+      padding: 0;
+      color: red;
+    }
+
+    .continue-btn {
+      margin-top: 20px;
+      height: 56px;
+      background-color: $main-color;
+      color: white;
+      font-weight: 600;
+      font-size: 16px;
+      text-transform: uppercase;
+      border-radius: 6px;
+    }
+
+    .resend-wrap {
+      margin-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .resend-btn {
+      color: red;
+    }
+  }
+
+  .success {
+    &-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 24px;
+
+      .continue-btn {
+        width: 100%;
+        margin-top: 20px;
+        height: 56px;
+        background-color: $main-color;
+        color: white;
+        font-weight: 600;
+        font-size: 16px;
+        text-transform: uppercase;
+        border-radius: 6px;
+      }
+    }
+
+    &-title {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 45px;
+      line-height: 52px;
+      color: $main-color;
+    }
+
+    &-subtitle {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      color: #828282;
+    }
+  }
 }

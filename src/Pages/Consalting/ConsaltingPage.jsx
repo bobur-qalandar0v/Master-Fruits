@@ -5,8 +5,19 @@ import ConsultingSwiper from "./ConsaltingSwiper";
 function ConsaltingPage() {
   return (
     <div className="consalting">
-      <div className="container">
-        <div className="consalting-page">
+      <div className="header-bottom">
+        <div className="backimg-wrap">
+          <div className="header-bottom__wrap">
+            <div className="container">
+              <div className="content-wrap-bottom">
+                <h1 className="recipes-header-title">Our Consulting</h1>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="consalting-page">
+        <div className="container">
           <div className="consalting-nav">
             <div className="nav-content">
               <p>
@@ -277,24 +288,22 @@ function ConsaltingPage() {
               <div className="request-btn-wrap">
                 <button>request our services</button>
               </div>
-
-              <div className="our-team">
-                <div className="container">
-                  <div className="our-team-wrap">
-                    <h1 className="our-team-title">Our Team</h1>
-                    <p className="our-team-subtitle">
-                      For all our projects, we draw on a wide network of local
-                      and international experts with both Central Asian and
-                      global experience. Our team combines strong theoretical
-                      knowledge with practical expertise and a deep
-                      understanding of the regional business environment. Below,
-                      meet some of our key experts.
-                    </p>
-                    <div className="our-team-swiper">
-                      <ConsultingSwiper />
-                    </div>
-                  </div>
-                </div>
+            </div>
+          </div>
+        </div>
+        <div className="our-team">
+          <div className="container">
+            <div className="our-team-wrap">
+              <h1 className="our-team-title">Our Team</h1>
+              <p className="our-team-subtitle">
+                For all our projects, we draw on a wide network of local and
+                international experts with both Central Asian and global
+                experience. Our team combines strong theoretical knowledge with
+                practical expertise and a deep understanding of the regional
+                business environment. Below, meet some of our key experts.
+              </p>
+              <div className="our-team-swiper">
+                <ConsultingSwiper />
               </div>
             </div>
           </div>

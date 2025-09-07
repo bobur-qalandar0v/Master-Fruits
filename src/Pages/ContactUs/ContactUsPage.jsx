@@ -1,9 +1,34 @@
 import React from "react";
 import MapSection from "./MapSection";
+import HomeIcon from "../../assets/icons/HomeIcon";
 
 function ContactUsPage() {
   return (
     <main className="main">
+      <div className="header-bottom">
+        <div className="backimg-wrap">
+          <div className="header-bottom__wrap">
+            <div className="container">
+              <div className="content-wrap-bottom">
+                <p style={{ display: "flex", alignItems: "center" }}>
+                  <HomeIcon />
+                </p>
+                <p
+                  style={{
+                    fontSize: "20px",
+                    color: "#666666",
+                    display: "flex",
+                    alignItems: "center",
+                  }}
+                >
+                  {"> "}
+                </p>
+                <p className="show-linkname">Contact us</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
       <div className="container">
         <div className="main-wrap">
           {/* Left Content */}

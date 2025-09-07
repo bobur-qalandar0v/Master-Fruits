@@ -117,4 +117,115 @@
       border-radius: 45px;
     }
   }
+
+  .our-team {
+    height: 830px;
+    width: 100%;
+    padding: 60px 0;
+    margin-top: 70px;
+    background: linear-gradient(180deg, #edf2ee 0%, #ffffff 100%);
+
+    &-wrap {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 40px;
+      overflow: hidden;
+    }
+
+    &-title {
+      padding: 0;
+      margin: 0;
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 120%;
+      color: #1a1a1a;
+    }
+
+    &-subtitle {
+      width: 1000px;
+      font-size: 16px;
+      line-height: 150%;
+      font-weight: 400;
+      text-align: center;
+      color: #666666;
+    }
+
+    &-swiper {
+      width: 100%;
+      height: 450px;
+      overflow: visible !important;
+    }
+
+    &-swiperslide {
+      height: 100%;
+    }
+
+    .swiper-button-lock {
+      display: block !important;
+    }
+
+    .custom-prev {
+      border-radius: 50%;
+      background-color: white;
+      width: 50px;
+      height: 50px;
+      position: absolute;
+      z-index: 1;
+      bottom: -10px;
+      right: 60px;
+    }
+
+    .custom-next {
+      border-radius: 50%;
+      background-color: white;
+      width: 50px;
+      height: 50px;
+      position: absolute;
+      bottom: -10px;
+      right: 0;
+      z-index: 10;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      border-radius: 8px;
+      box-shadow: 0px 20px 48px 0px #00260314;
+      overflow: hidden;
+
+      &-img {
+        height: 340px;
+        object-fit: cover;
+      }
+
+      .content-wrap {
+        padding: 20px 16px;
+        border-bottom-left-radius: 8px;
+        border-bottom-right-radius: 8px;
+      }
+
+      .card-title {
+        padding: 0;
+        margin: 0;
+        font-size: 18px;
+        font-weight: 500;
+        color: #1a1a1a;
+        line-height: 150%;
+      }
+
+      .card-subtitle {
+        padding: 0;
+        margin: 0;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 150%;
+        margin-top: 7px;
+        color: #808080;
+      }
+    }
+  }
 }

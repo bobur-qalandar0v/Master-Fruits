@@ -17,10 +17,10 @@ function DashboardSwiper() {
         }}
         className="mySwiper"
       >
-        <SwiperSlide>
+        <SwiperSlide className="dashboardswiper-slide">
           <img className="swiper-img" src="/swiperimg.jpg" alt="img" />
         </SwiperSlide>
-        <SwiperSlide>
+        <SwiperSlide className="dashboardswiper-slide">
           <img className="swiper-img" src="/swiperimg.jpg" alt="img" />
         </SwiperSlide>
       </Swiper>

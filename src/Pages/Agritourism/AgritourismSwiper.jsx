@@ -17,10 +17,10 @@ function AgritourismSwiper() {
         }}
         className="mySwiper"
       >
-        <SwiperSlide>
+        <SwiperSlide className="dashboardswiper-slide">
           <img className="swiper-img" src="/agritourismswiper.png" alt="img" />
         </SwiperSlide>
-        <SwiperSlide>
+        <SwiperSlide className="dashboardswiper-slide">
           <img className="swiper-img" src="/agritourismswiper.png" alt="img" />
         </SwiperSlide>
       </Swiper>

@@ -99,7 +99,7 @@ export const contents = {
     img: "/OtherFruits.jpg",
   },
   Store: {
-    title: "Our Store",
+    title: "Farm Shop & Online Store",
     text: "Shop fresh fruits directly from our farm...",
     img: "/OtherFruits.jpg",
   },
@@ -109,3 +109,178 @@ export const contents = {
     img: "/Tree2.png",
   },
 };
+
+export const ourteam = [
+  {
+    name: "Shakhnoza Sayfudinova",
+    role: "Founder & General Director",
+    img: "/OurTeam1.jpg",
+  },
+  {
+    name: "Umid Sayfudinov",
+    role: "Executive Director & Agriculture advisor",
+    img: "/OurTeam2.jpg",
+  },
+  {
+    name: "Timothy Mitchell (USA)",
+    role: "Consultant - Agriculture systems",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Ryan Andrews (USA)",
+    role: "Controlled irrigation system engineer",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Shakhnoza Sayfudinova",
+    role: "Founder & General Director",
+    img: "/OurTeam1.jpg",
+  },
+  {
+    name: "Umid Sayfudinov",
+    role: "Executive Director & Agriculture advisor",
+    img: "/OurTeam2.jpg",
+  },
+  {
+    name: "Timothy Mitchell (USA)",
+    role: "Consultant - Agriculture systems",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Ryan Andrews (USA)",
+    role: "Controlled irrigation system engineer",
+    img: "/OurTeamEmpty.png",
+  },
+];
+
+export const ourproducts = [
+  {
+    id: 1,
+    image: "/grape.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+  {
+    id: 2,
+    image: "/pomegranade.png",
+    type: "Processed products",
+    price: "12 000",
+  },
+  {
+    id: 3,
+    image: "/grape.png",
+    type: "Plant protection",
+    price: "12 000",
+  },
+  {
+    id: 4,
+    image: "/pomegranade.png",
+    type: "Plant nutrition",
+    price: "12 000",
+  },
+  {
+    id: 5,
+    image: "/grape.png",
+    type: "Other",
+    price: "12 000",
+  },
+  {
+    id: 6,
+    image: "/pomegranade.png",
+    type: "Processed products",
+    price: "12 000",
+  },
+  {
+    id: 7,
+    image: "/grape.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+  {
+    id: 8,
+    image: "/pomegranade.png",
+    type: "Plant nutrition",
+    price: "12 000",
+  },
+  {
+    id: 9,
+    image: "/grape.png",
+    type: "Other",
+    price: "12 000",
+  },
+  {
+    id: 10,
+    image: "/pomegranade.png",
+    type: "Processed products",
+    price: "12 000",
+  },
+  {
+    id: 11,
+    image: "/grape.png",
+    type: "Plant protection",
+    price: "12 000",
+  },
+  {
+    id: 12,
+    image: "/pomegranade.png",
+    type: "Plant nutrition",
+    price: "12 000",
+  },
+];
+
+export const selectimages = [
+  {
+    id: 1,
+    image: "/Limanade.png",
+  },
+  {
+    id: 2,
+    image: "/grape.png",
+  },
+  {
+    id: 3,
+    image: "/Limanade2.png",
+  },
+];
+
+export const relatedproducts = [
+  {
+    id: 1,
+    image: "/grape.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+  {
+    id: 2,
+    image: "/Limanade.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+  {
+    id: 3,
+    image: "/grape.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+  {
+    id: 4,
+    image: "/Limanade.png",
+    type: "Fresh products",
+    price: "12 000",
+  },
+];
+
+export const selectimagesrecipe = [
+  {
+    id: 1,
+    image: "/recipe1.png",
+  },
+  {
+    id: 2,
+    image: "/recipe1.png",
+  },
+  {
+    id: 3,
+    image: "/recipe1.png",
+  },
+];
