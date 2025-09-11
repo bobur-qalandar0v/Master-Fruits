@@ -1,11 +1,18 @@
 import React, { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import AgritourismSwiper from "../Agritourism/AgritourismSwiper";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
 import { contents } from "../../constants/data";
 
 function OurFarmPage() {
+  const navigate = useNavigate();
+
   const [activeFruit, setActiveFruit] = useState("Raspberry");
+
+  const handleShopNav = () => {
+    navigate("/contact-us");
+  };
+
   return (
     <>
       <div className="swiper-wrap">
@@ -66,7 +73,10 @@ function OurFarmPage() {
                   </button>
                 ) : (
                   <div className="buttons">
-                    <button className="shopnow-btn">
+                    <button
+                      className="shopnow-btn"
+                      onClick={() => handleShopNav()}
+                    >
                       Shop Now{" "}
                       <p className="shopnow-icon">
                         <FooterArrowIcon color="white" />
@@ -104,7 +114,10 @@ function OurFarmPage() {
             </div>
             <button className="button">
               View All{" "}
-              <span className="read-more-icon">
+              <span
+                className="read-more-icon"
+                style={{ transform: "rotate(180deg)" }}
+              >
                 <FooterArrowIcon color="white" />
               </span>
             </button>

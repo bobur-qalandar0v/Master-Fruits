@@ -1,8 +1,17 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import ConsultingSwiper from "./ConsaltingSwiper";
+import FAQ from "../HomePage/FAQ";
+import OurPartners from "../HomePage/OurPartners";
 
 function ConsaltingPage() {
+  const scrollToSection = (id) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <div className="consalting">
       <div className="header-bottom">
@@ -29,32 +38,58 @@ function ConsaltingPage() {
             </div>
             <div className="nav-links">
               <div className="links-left">
-                <Link className="consalting-links" to="#">
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Feasibility-services")}
+                >
                   Feasibility services
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Farm & Facility Design")}
+                >
                   Farm & Facility Design
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Investment Due Diligence")}
+                >
                   Investment Due Diligence
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Market & Industry Research")}
+                >
                   Market & Industry Research
-                </Link>
+                </button>
               </div>
               <div className="links-right">
-                <Link className="consalting-links" to="#">
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Local Food System planning")}
+                >
                   Local Food System planning
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Agritourism")}
+                >
                   Agritourism
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() => scrollToSection("Environmental Safeguarding")}
+                >
                   Environmental Safeguarding
-                </Link>
-                <Link className="consalting-links" to="#">
+                </button>
+                <button
+                  className="consalting-links"
+                  onClick={() =>
+                    scrollToSection("Education & Workshops services")
+                  }
+                >
                   Education & Workshops services
-                </Link>
+                </button>
               </div>
             </div>
           </div>
@@ -63,7 +98,7 @@ function ConsaltingPage() {
             <h1 className="main-title">Overview Of Services</h1>
             <div className="consalting-main-cards">
               {/* Feasibility Assessments */}
-              <div className="card-item-left">
+              <div className="card-item-left" id="Feasibility-services">
                 <img
                   className="left-img"
                   src="/FeasibilityAssessments.png"
@@ -88,7 +123,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="left-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/feasibility-assessments"
+                      className="main-links"
+                    >
                       Feasibility Assessments
                     </Link>
                   </div>
@@ -96,7 +134,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Farm & Facility Design */}
-              <div className="card-item-right">
+              <div className="card-item-right" id="Farm & Facility Design">
                 <div className="right-title">
                   <h1>Farm & Facility Design</h1>
                   <p>
@@ -111,7 +149,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="right-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/farm-facility-design"
+                      className="main-links"
+                    >
                       Farm & Facility Design
                     </Link>
                   </div>
@@ -124,7 +165,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Investment Due Diligence */}
-              <div className="card-item-left">
+              <div className="card-item-left" id="Investment Due Diligence">
                 <img
                   className="left-img"
                   src="/InvestmentDueDiligence.png"
@@ -139,7 +180,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="left-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/investment-due-diligence"
+                      className="main-links"
+                    >
                       Investment Due Diligence
                     </Link>
                   </div>
@@ -147,7 +191,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Market & Industry Research */}
-              <div className="card-item-right">
+              <div className="card-item-right" id="Market & Industry Research">
                 <div className="right-title">
                   <h1>Market & Industry Research</h1>
                   <p>
@@ -160,7 +204,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="right-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/market-industry-research"
+                      className="main-links"
+                    >
                       Market & Industry Research
                     </Link>
                   </div>
@@ -173,7 +220,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Local Food System planning */}
-              <div className="card-item-left">
+              <div className="card-item-left" id="Local Food System planning">
                 <img
                   className="left-img"
                   src="/LocalFoodSystemplanning.png"
@@ -195,7 +242,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="left-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/local-food-system-planning"
+                      className="main-links"
+                    >
                       Local Food System planning
                     </Link>
                   </div>
@@ -203,7 +253,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Agritourism */}
-              <div className="card-item-right">
+              <div className="card-item-right" id="Agritourism">
                 <div className="right-title">
                   <h1>Agritourism</h1>
                   <p>
@@ -219,7 +269,7 @@ function ConsaltingPage() {
                   </p>
                   <div className="right-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link to="/consulting/agroturizm" className="main-links">
                       Agritourism Services
                     </Link>
                   </div>
@@ -232,7 +282,7 @@ function ConsaltingPage() {
               </div>
 
               {/* Environmental Safeguarding Strategies */}
-              <div className="card-item-left">
+              <div className="card-item-left" id="Environmental Safeguarding">
                 <img
                   className="left-img"
                   src="/EnvironmentalSafeguardingStrategies.png"
@@ -252,7 +302,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="left-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/environmental-safeguarding-strategies"
+                      className="main-links"
+                    >
                       Environmental Safeguarding Strategies
                     </Link>
                   </div>
@@ -260,7 +313,10 @@ function ConsaltingPage() {
               </div>
 
               {/* Educational Programs & Workshops */}
-              <div className="card-item-right">
+              <div
+                className="card-item-right"
+                id="Education & Workshops services"
+              >
                 <div className="right-title">
                   <h1>Educational Programs & Workshops</h1>
                   <p>
@@ -273,7 +329,10 @@ function ConsaltingPage() {
                   </p>
                   <div className="right-more-info">
                     More info on{" "}
-                    <Link to="#" className="main-links">
+                    <Link
+                      to="/consulting/educational-programs-workshops"
+                      className="main-links"
+                    >
                       Educational Programs & Workshops
                     </Link>
                   </div>
@@ -302,10 +361,16 @@ function ConsaltingPage() {
                 practical expertise and a deep understanding of the regional
                 business environment. Below, meet some of our key experts.
               </p>
-              <div className="our-team-swiper">
+              <div className="our-team-cards">
                 <ConsultingSwiper />
               </div>
+              <div style={{ marginTop: "80px" }}>
+                <FAQ />
+              </div>
             </div>
+          </div>
+          <div style={{ marginTop: "80px" }}>
+            <OurPartners />
           </div>
         </div>
       </div>

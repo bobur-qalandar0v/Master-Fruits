@@ -1,6 +1,5 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import HomeIcon from "../../assets/icons/HomeIcon";
 
 function Volunteer() {
   return (
@@ -10,20 +9,9 @@ function Volunteer() {
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p className="show-linkname">Volunteering & Internships</p>
+                <h1 className="recipes-header-title">
+                  Volunteer & Internships
+                </h1>
               </div>
             </div>
           </div>

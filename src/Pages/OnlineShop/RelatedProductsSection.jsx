@@ -1,11 +1,15 @@
-import React from "react";
+import React, { useContext } from "react";
 import { relatedproducts } from "../../constants/data";
 import BasketCartIcon from "../../assets/icons/BasketCartIcon";
 import EyeIcon from "../../assets/icons/EyeIcon";
 import { useNavigate } from "react-router-dom";
+import { ModalContext } from "../../constants/ModalContext";
 
 function RelatedProductsSection() {
   const navigate = useNavigate();
+
+  const { openShopModal, setOpenShopModal } = useContext(ModalContext);
+  console.log(openShopModal);
 
   const handleDescription = () => {
     navigate("/online-shop/description");
@@ -39,7 +43,10 @@ function RelatedProductsSection() {
                   </button>
                 </div>
               </div>
-              <button className="eye-btn">
+              <button
+                className="eye-btn"
+                onClick={() => setOpenShopModal(true)}
+              >
                 <EyeIcon />
               </button>
             </div>

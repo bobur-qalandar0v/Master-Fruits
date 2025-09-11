@@ -1,29 +1,15 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import HomeIcon from "../../assets/icons/HomeIcon";
 
 function Pragramms() {
   return (
     <>
-    <div className="header-bottom">
+      <div className="header-bottom">
         <div className="backimg-wrap">
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p className="show-linkname">Development Programms</p>
+                <h1 className="recipes-header-title">Development Programs</h1>
               </div>
             </div>
           </div>

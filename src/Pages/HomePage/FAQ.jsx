@@ -44,12 +44,6 @@ const FAQ = () => {
     },
   ];
 
-  faqItems.map((index, item) => {
-    activeIndex === index ? console.log("teng") : console.log("tengmas");
-  });
-
-  console.log(activeIndex);
-
   return (
     <div className="accordion-container">
       <h2 className="accordion-title">

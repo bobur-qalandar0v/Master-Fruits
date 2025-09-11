@@ -2,11 +2,11 @@ import React, { useState } from "react";
 import ReadMoreIcon from "../../assets/icons/ReadMoreIcon";
 import BasketCartIcon from "../../assets/icons/BasketCartIcon";
 import { selectimages } from "../../constants/data";
-import RelatedProductsSection from "./RelatedProductsSection";
 import LatestNewsSection from "./LatestNewsSection";
 import CostumerSaysSection from "../Agritourism/CostumerSaysSection";
 import { useNavigate } from "react-router-dom";
 import HomeIcon from "../../assets/icons/HomeIcon";
+import RelatedProductsSection from "./RelatedProductsSection";
 
 function ShopItem() {
   const navigate = useNavigate();
@@ -37,43 +37,7 @@ function ShopItem() {
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p style={{ color: "#808080" }}>Online Shop</p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {">"}
-                </p>
-                <p style={{ color: "#808080" }}>Fresh products</p>
-
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {">"}
-                </p>
-                <p className="show-linkname">Raspberry</p>
+                <h1 className="recipes-header-title">Online Shop</h1>
               </div>
             </div>
           </div>

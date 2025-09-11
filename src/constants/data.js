@@ -127,28 +127,28 @@ export const ourteam = [
     img: "/OurTeamEmpty.png",
   },
   {
-    name: "Ryan Andrews (USA)",
-    role: "Controlled irrigation system engineer",
-    img: "/OurTeamEmpty.png",
-  },
-  {
-    name: "Shakhnoza Sayfudinova",
-    role: "Founder & General Director",
-    img: "/OurTeam1.jpg",
-  },
-  {
-    name: "Umid Sayfudinov",
-    role: "Executive Director & Agriculture advisor",
-    img: "/OurTeam2.jpg",
-  },
-  {
-    name: "Timothy Mitchell (USA)",
-    role: "Consultant - Agriculture systems",
+    name: "Wouter van Eeden Petersman (Netherlands)",
+    role: "Consultant - Agriculture economics",
     img: "/OurTeamEmpty.png",
   },
   {
     name: "Ryan Andrews (USA)",
     role: "Controlled irrigation system engineer",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Peter Frans de Jong (Netherlands)",
+    role: "Consultant - Precision technology",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Patrick Brady (USA)",
+    role: "Consultant - Integrated plant protection (IPM)",
+    img: "/OurTeamEmpty.png",
+  },
+  {
+    name: "Knut Erland Rosvold (Norway)",
+    role: "Consultant - renewable (solar) energy systems",
     img: "/OurTeamEmpty.png",
   },
 ];
@@ -282,5 +282,170 @@ export const selectimagesrecipe = [
   {
     id: 3,
     image: "/recipe1.png",
+  },
+];
+
+export const portfolio = [
+  {
+    id: 1,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 2,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 3,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 4,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 5,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 6,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 7,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 8,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 9,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 10,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 11,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 12,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 13,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 14,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 15,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 16,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 17,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
+  },
+  {
+    id: 18,
+    location: "9 regions of Uzbekistan",
+    title: "Intensive fruit cultivation systems development and implementation",
+    description:
+      "From 2012 to 2020, our current consultants played a key role in two major GIZ-led rural development projects funded by BMZ and the EU across Uzbekistan. With their contribution seven pilot sites for intensive fruit cultivation and supported four fruit processing demonstrations, including walnut cracking, drying, juice extraction, and ULO storage. Over 400 farmers were trained, with our consultants providing end-to-end support—from site planning and equipment sourcing to technical training and capacity building.",
+    renderedtext: "Services Rendered",
+    renderedcontent: "Concept Development, Farm design and Implementation",
   },
 ];

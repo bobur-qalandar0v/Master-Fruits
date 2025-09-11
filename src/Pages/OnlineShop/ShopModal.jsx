@@ -1,12 +1,15 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import BasketCartIcon from "../../assets/icons/BasketCartIcon";
 import { selectimages } from "../../constants/data";
 import ReadMoreIcon from "../../assets/icons/ReadMoreIcon";
 import Xicon from "../../assets/icons/Xicon";
+import { ModalContext } from "../../constants/ModalContext";
 
-function ShopModal({ openShopModal, setOpenShopModal }) {
+function ShopModal() {
+  const { openShopModal, setOpenShopModal } = useContext(ModalContext);
+
   const [selectedIndex, setSelectedIndex] = useState(0);
-  const [productinfo, setProductInfo] = useState(1);
+
   const goUp = () => {
     setSelectedIndex((prev) =>
       prev === 0 ? selectimages.length - 1 : prev - 1

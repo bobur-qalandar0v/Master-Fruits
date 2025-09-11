@@ -4,7 +4,6 @@ import By from "../../assets/icons/ByIcon";
 import SearchIcon from "../../assets/icons/searchIcon";
 import Calendar from "../../assets/icons/CalendarIcon";
 import LatestNewsSection from "../OnlineShop/LatestNewsSection";
-import HomeIcon from "../../assets/icons/HomeIcon";
 
 function SingleBlog() {
   return (
@@ -14,46 +13,13 @@ function SingleBlog() {
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  Blog
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {">"}
-                </p>
-                <p className="show-linkname">Single Blog</p>
+                <h1 className="recipes-header-title">Blog</h1>
               </div>
             </div>
           </div>
         </div>
       </div>
-      <div className="container">
+      <div className="container" style={{ marginBottom: "50px" }}>
         <div className="library">
           <div className="library_wrap">
             <div className="blog_asd">

@@ -20,20 +20,7 @@ function Blog() {
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p className="show-linkname">Blog</p>
+                <h1 className="recipes-header-title">Blog</h1>
               </div>
             </div>
           </div>

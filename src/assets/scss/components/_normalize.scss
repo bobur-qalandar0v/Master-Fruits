@@ -81,3 +81,72 @@ button {
   justify-content: center;
   align-items: center;
 }
+
+.portifolio {
+  margin-top: 40px;
+
+  &-title {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 167%;
+    color: #525560;
+  }
+
+  &_wrap {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+
+    &-item {
+      border-radius: 20px;
+      overflow: hidden;
+
+      > img {
+        width: 100%;
+      }
+    }
+  }
+  &_item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0;
+
+    > h2 {
+      font-weight: 600;
+      font-size: 28px;
+      line-height: 32px;
+      color: #1a1a1a;
+    }
+
+    > p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #666666;
+    }
+
+    .request {
+      font-weight: 700;
+      font-style: Italic;
+      font-size: 16px;
+      line-height: 24px;
+      text-decoration: underline;
+      text-decoration-style: solid;
+      text-decoration-thickness: 0%;
+      color: $main-color;
+    }
+  }
+}
+.location_wrap {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  > span {
+    color: $main-color;
+  }
+}

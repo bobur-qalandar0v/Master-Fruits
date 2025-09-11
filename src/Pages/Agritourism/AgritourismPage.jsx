@@ -1,6 +1,6 @@
 import React from "react";
 import AgritourismSwiper from "./AgritourismSwiper";
-import AgritourismSection from "../HomePage/AgritourismSection";  
+import AgritourismSection from "../HomePage/AgritourismSection";
 import PlayVideoIcon from "../../assets/icons/PlayVideoIcon";
 import { Link } from "react-router-dom";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
@@ -9,6 +9,7 @@ import OurServicesSection from "./OurServicesSection";
 import CostumerSaysSection from "./CostumerSaysSection";
 import ContactUsSection from "../ContactUs/ContactUsSection";
 import MapSection from "../ContactUs/MapSection";
+import FAQ from "../HomePage/FAQ";
 
 function AgritourismPage() {
   return (
@@ -161,9 +162,9 @@ function AgritourismPage() {
 
         <CostumerSaysSection />
 
-        <ContactUsSection />
-
-        <MapSection />
+        <div className="container" style={{ margin: "100px auto" }}>
+          <FAQ />
+        </div>
       </div>
     </div>
   );

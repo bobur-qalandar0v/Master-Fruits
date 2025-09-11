@@ -195,14 +195,14 @@
 }
 
 .quick-link,
-.service-link,
+.more-link,
 .contact-us,
 .follow-us {
   color: white;
 }
 
 .quicks-links,
-.services-links,
+.more-links,
 .contact-us-links {
   display: flex;
   flex-direction: column;
@@ -285,4 +285,51 @@
 
 .bottom-links:hover {
   text-decoration: underline;
+}
+
+.privacy {
+  margin: 50px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  > h2 {
+    margin: 0;
+    padding: 0;
+  }
+
+  > p {
+    margin: 0;
+    padding: 0;
+  }
+
+  .our-web-site {
+    display: flex;
+    gap: 10px;
+  }
+
+  .site-link {
+    color: blue;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.terms {
+  margin: 50px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  > h2 {
+    margin: 0;
+    padding: 0;
+  }
+
+  > p {
+    margin: 0;
+    padding: 0;
+  }
 }

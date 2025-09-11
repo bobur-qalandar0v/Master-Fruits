@@ -17,15 +17,15 @@ import VideoCorusel from "./VideoCorusel";
 import OurPartners from "./OurPartners";
 
 function HomePage() {
-  const [current, setCurrent] = useState(0);
+  // const [current, setCurrent] = useState(0);
 
-  const nextSlide = () => {
-    setCurrent((prev) => (prev + 1) % slides.length);
-  };
+  // const nextSlide = () => {
+  //   setCurrent((prev) => (prev + 1) % slides.length);
+  // };
 
-  const prevSlide = () => {
-    setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
-  };
+  // const prevSlide = () => {
+  //   setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
+  // };
 
   return (
     <section className="home">
@@ -35,7 +35,8 @@ function HomePage() {
           <div className="swiper-body">
             <p className="swiper-body__subtitle">Our mission</p>
             <h1 className="swiper-body__title">
-              We build green and clean environment
+              Empowering a global shift toward smarter, more resilient
+              agriculture through knowledge, innovation, and sustainability
             </h1>
           </div>
           <div className="body-container">
@@ -181,7 +182,7 @@ function HomePage() {
                 hendrerit suscipit egestas. Nunc eget congue ante. Vivamus ut
                 sapien et ex volutpat tincidunt eget at felis.
               </p>
-              <Link to="/agritouirsm" className="read-more-btn">
+              <Link to="/agritourism" className="read-more-btn">
                 Read more{" "}
                 <span className="read-more-icon">
                   <FooterArrowIcon color="white" />
@@ -190,7 +191,7 @@ function HomePage() {
             </div>
             <div className="agritourism-main">
               <div className="main-left">
-                <div className="top">
+                <div className="main-left-top">
                   <div className="top-icon">
                     <Agritourism1Icon />
                   </div>
@@ -203,7 +204,7 @@ function HomePage() {
                     Vivamus ut sapien et ex volutpat tincidunt eget at felis.
                   </p>
                 </div>
-                <div className="bottom">
+                <div className="main-left-bottom">
                   <div className="bottom-icon">
                     <Agritourism2Icon />
                   </div>

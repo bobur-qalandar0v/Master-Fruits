@@ -9,10 +9,6 @@ function VideoCorusel() {
     <>
       <div className="container">
         <div className="video-carousel">
-          {/* <button className="arrow left" onClick={prevSlide}>
-            &#8249;
-          </button> */}
-
           <div
             className="video-slide"
             style={{ backgroundImage: `url(${thumbnail})` }}
@@ -25,10 +21,6 @@ function VideoCorusel() {
               </button>
             </div>
           </div>
-
-          {/* <button className="arrow right" onClick={nextSlide}>
-            &#8250;
-          </button> */}
         </div>
       </div>
     </>

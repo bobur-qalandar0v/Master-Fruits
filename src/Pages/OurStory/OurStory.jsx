@@ -5,7 +5,7 @@ import MapSection from "../ContactUs/MapSection";
 function OurStory() {
   return (
     <>
-    <div className="header-bottom">
+      <div className="header-bottom">
         <div className="backimg-wrap">
           <div className="header-bottom__wrap">
             <div className="container">
@@ -142,43 +142,7 @@ function OurStory() {
               </span>
             </div>
           </div>
-          <div className="bottom_text">
-            <h1>More Than a Business</h1>
-            <div className="text-wrap">
-              <p>
-                Today, Fruit Master Consulting is so much more than a business.
-              </p>
-              {/*  */}
-              <p>
-                It’s a heartbeat. A homegrown movement. A living, breathing
-                vision for what farming can be. <br />
-                What began with a few saplings and a shared dream has blossomed
-                into a vibrant platform for change — a place where tradition
-                meets innovation, where hands-on learning meets high ideals, and
-                where the quiet rhythms of rural life echo with global
-                relevance.
-              </p>
-              {/*  */}
-              <p>
-                We’ve turned fields into classrooms. <br />
-                Solar panels into storytellers. <br />
-                Cups of coffee into moments of meaning. <br />
-              </p>
-              {/*  */}
-              <p>
-                This is where agriculture becomes art, where soil becomes soul,
-                and where every visitor, every plant, every idea adds to
-                something bigger than us.
-              </p>
-              {/*  */}
-              <p>
-                We’re not just growing crops. <br />
-                We’re growing consciousness, community, and courage. <br />
-                We’re growing what’s possible — one root, one conversation, one
-                harvest at a time.
-              </p>
-            </div>
-          </div>
+
           <ContactUsSection />
         </div>
       </div>

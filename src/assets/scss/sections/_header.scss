@@ -165,14 +165,47 @@
 .header-right {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 20px;
   color: #666666;
+
+  .favorite-link,
+  .basketcart-btn-header {
+    position: relative;
+
+    .favorite-count,
+    .basketcart-count {
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      font-size: 12px;
+      color: white;
+      background-color: $main-color;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  .profile-header {
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #eeeeee;
+  }
 }
 
 .select {
   border: none;
   outline: none;
-  color: #666666;
+  // color: #666666;
+  color: #b3b3b3;
+  background: transparent;
 }
 
 .header-bottom {
@@ -182,11 +215,10 @@
 .header-bottom__wrap {
   width: 100%;
   height: 100%;
-  transform: rotate(180deg);
   background: linear-gradient(
     90.02deg,
     rgba(0, 0, 0, 0.7) 0.03%,
-    rgba(0, 0, 0, 0) 91.31%
+    rgba(0, 0, 0, 0) 100%
   );
 }
 
@@ -202,10 +234,9 @@
 .backimg-wrap {
   width: 100%;
   height: 120px;
-  background-image: url("/public/backimg.jpg");
+  background-image: url("/public/backimg.png");
   background-size: cover;
   background-position: center;
-  transform: rotate(180deg);
 }
 
 .backimg {
@@ -228,4 +259,164 @@
   font-size: 38px;
   line-height: 20px;
   text-align: center;
+}
+
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1001;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);
+  display: flex;
+  justify-content: flex-end;
+  pointer-events: none;
+  transition: all 0.3s ease-in-out;
+
+  &.show {
+    background: rgb(0, 0, 0, 0.5);
+    pointer-events: auto;
+  }
+}
+
+.drawer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 450px;
+  height: 100%;
+  padding: 40px;
+  background-color: white;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+  z-index: 1002;
+
+  &.open {
+    transform: translateX(0);
+  }
+}
+
+.drawer-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.drawer-title {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+  color: #1a1a1a;
+}
+
+.close-drawer {
+  width: 45px;
+  height: 45px;
+}
+
+.remove-product {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 1px solid #cccccc;
+}
+
+.product-list-drawer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.img-name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.drawer-img {
+  width: 120px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.product-name-wrapper {
+  display: flex;
+  flex-direction: column;
+
+  > p {
+    margin: 0;
+    padding: 0;
+  }
+
+  .product__name {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #4d4d4d;
+  }
+
+  .kg-count-price {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #4d4d4d;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .product-uzs {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+  }
+}
+
+.drawer-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-uzs-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  .footer-product-count {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #1a1a1a;
+  }
+
+  .footer-price {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    color: #1a1a1a;
+  }
+}
+
+.footer-checkout-btn {
+  width: 100%;
+  height: 50px;
+  border-radius: 45px;
+  font-size: 16px;
+  line-height: 120%;
+  font-weight: 600;
+  color: white;
+  background-color: #00b207;
+}
+
+.tocart-btn {
+  width: 100%;
+  height: 50px;
+  border-radius: 45px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 120%;
+  color: #00b207;
+  background-color: #56ac591a;
 }

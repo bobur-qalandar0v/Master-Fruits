@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
 import OurFarm3Icon from "../../assets/icons/OurFarm3Icon";
 import NaushnikIcon from "../../assets/icons/NaushnikIcon";
@@ -8,15 +8,15 @@ import BasketCartIcon from "../../assets/icons/BasketCartIcon";
 import { ourproducts } from "../../constants/data";
 import EyeIcon from "../../assets/icons/EyeIcon";
 import LatestNewsSection from "./LatestNewsSection";
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import CostumerSaysSection from "../Agritourism/CostumerSaysSection";
-import HomeIcon from "../../assets/icons/HomeIcon";
 import ShopModal from "./ShopModal";
+import { ModalContext } from "../../constants/ModalContext";
 
 function OnlineShop() {
   const navigate = useNavigate();
 
-  const [openShopModal, setOpenShopModal] = useState(false);
+  const { setOpenShopModal } = useContext(ModalContext);
 
   let localNav = localStorage.getItem("selected")
     ? localStorage.getItem("selected")
@@ -74,20 +74,7 @@ function OnlineShop() {
           <div className="header-bottom__wrap">
             <div className="container">
               <div className="content-wrap-bottom">
-                <p style={{ display: "flex", alignItems: "center" }}>
-                  <HomeIcon />
-                </p>
-                <p
-                  style={{
-                    fontSize: "20px",
-                    color: "#666666",
-                    display: "flex",
-                    alignItems: "center",
-                  }}
-                >
-                  {"> "}
-                </p>
-                <p className="show-linkname">Online Shop</p>
+                <h1 className="recipes-header-title">Online shop</h1>
               </div>
             </div>
           </div>
@@ -303,10 +290,6 @@ function OnlineShop() {
       <div className="costumer-says-section">
         <CostumerSaysSection />
       </div>
-      <ShopModal
-        openShopModal={openShopModal}
-        setOpenShopModal={setOpenShopModal}
-      />
     </div>
   );
 }

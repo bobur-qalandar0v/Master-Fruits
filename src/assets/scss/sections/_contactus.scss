@@ -1,147 +1,4 @@
-@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
-
-// * {
-//   margin: 0;
-//   padding: 0;
-//   box-sizing: border-box;
-// }
-
-// html,
-// body {
-//   width: 100%;
-//   height: 100%;
-//   font-family: Poppins;
-// }
-
-// .container {
-//   max-width: 1440px;
-//   width: 100%;
-//   height: 100%;
-//   margin: 0 auto;
-// }
-
-// button {
-//   color: inherit;
-//   background-color: transparent;
-//   border: none;
-//   cursor: pointer;
-// }
-
-// a {
-//   text-decoration: none;
-//   color: inherit;
-// }
-
-// .header {
-//   display: flex;
-//   flex-direction: column;
-// }
-
-// .header-top {
-//   background-color: #333333;
-// }
-
-// .header-top__wrap {
-//   display: flex;
-//   align-items: center;
-//   justify-content: space-between;
-//   height: 42px;
-//   padding: 0 10px;
-// }
-
-// .header-location {
-//   display: flex;
-//   align-items: center;
-//   gap: 5px;
-// }
-
-// .location-text {
-//   font-size: 14px;
-//   color: #b3b3b3;
-// }
-
-// .header-login-logout {
-//   color: #b3b3b3;
-// }
-
-// .header-center__wrap {
-//   display: flex;
-//   justify-content: space-between;
-//   align-items: center;
-//   height: 70px;
-//   padding: 0 10px 0 0;
-// }
-
-// .header-logo {
-//   width: 180px;
-//   height: 100%;
-// }
-
-// .logo-img {
-//   width: 100%;
-//   height: 100%;
-//   object-fit: cover;
-// }
-
-// .header-nav__wrap {
-//   height: 100%;
-//   display: flex;
-//   align-items: center;
-// }
-
-// .header-nav__item {
-//   height: 100%;
-//   display: flex;
-//   align-items: center;
-//   gap: 30px;
-// }
-
-// .nav-links {
-//   color: #666666;
-//   white-space: nowrap;
-// }
-
-// .home-link {
-//   color: #2da884;
-// }
-
-// .header-right {
-//   display: flex;
-//   align-items: center;
-//   gap: 10px;
-//   color: #666666;
-// }
-
-// .select {
-//   border: none;
-//   outline: none;
-//   color: #666666;
-// }
-
-// .header-bottom {
-//   position: relative;
-// }
-
-// .header-bottom__wrap {
-//   display: flex;
-//   align-items: center;
-//   gap: 10px;
-//   padding: 0 10px;
-//   position: absolute;
-//   top: 40%;
-// }
-
-// .backimg {
-//   width: 100%;
-//   height: 120px;
-//   object-fit: cover;
-//   transform: rotate(180deg);
-// }
-
-// .show-linkname {
-//   color: #2da884;
-//   font-size: 16px;
-// }
+// @import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
 
 .main-wrap {
   width: 100%;
@@ -299,4 +156,74 @@
 .iframe {
   width: 100%;
   height: 100%;
+}
+
+.request-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 80px auto;
+  box-shadow: 0px 0px 56px 0px #00260314;
+  border-radius: 8px;
+  padding: 40px 60px;
+}
+
+.request-title {
+  margin: 0;
+  padding: 0;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 150%;
+  color: #1a1a1a;
+}
+
+.request-subtitle {
+  margin: 0;
+  padding: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 170%;
+  color: #333333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.request-input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 18px;
+  outline: none;
+  transition: border-color 0.2s ease;
+
+  &:focus {
+    border-color: #2da884;
+  }
+}
+
+.first-last-name,
+.email-phone__input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.textarea__input {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 18px;
+  resize: none;
+  min-height: 170px;
+  outline: none;
+  transition: border-color 0.2s ease;
 }

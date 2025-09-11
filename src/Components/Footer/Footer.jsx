@@ -7,6 +7,7 @@ import InstagramIcon from "../../assets/icons/InstagramIcon";
 import YoutubeIcon from "../../assets/icons/YoutubeIcon";
 import FaceBookIcon from "../../assets/icons/FaceBookIcon";
 import FooterArrowIcon from "../../assets/icons/FooterArrowIcon";
+import { Link } from "react-router-dom";
 
 function Footer() {
   return (
@@ -16,68 +17,77 @@ function Footer() {
           <div className="footer-wrap">
             <div className="footer-top">
               <div className="footer-logo">
-                <a href="#">
+                <Link to="/">
                   <img className="footer-logo-img" src="/Logo.png" alt="LOGO" />
-                </a>
+                </Link>
                 <p className="logo-text">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi
-                  sit amet neque tortor.
+                  “Fruit Master Consulting” is the commercial brand of “A Master
+                  Fruit LLC”, under which the company conducts its business
+                  activities and provides consulting services. 
                 </p>
-              </div>
-              <div className="quick-link">
-                <h2>Quick Links</h2>
-                <div className="quicks-links">
-                  <a href="#">Sustainability</a>
-                  <a href="#">Blog</a>
-                  <a href="#">About Us</a>
-                  <a href="#">Contact Us</a>
-                </div>
-              </div>
-              <div className="service-link">
-                <h2>Services</h2>
-                <div className="services-links">
-                  <a href="#">Consulting</a>
-                  <a href="#">Our farm</a>
-                  <a href="#">Agritourism</a>
-                  <a href="#">Online shop</a>
-                </div>
               </div>
               <div className="contact-us">
                 <h2>Contact Us</h2>
                 <div className="contact-us-links">
-                  <a className="contact-links" href="#">
+                  <a
+                    href="mailto:info@master-fruit.com"
+                    className="contact-links"
+                  >
                     <FooterEmailIcon />
                     hello@website.com
                   </a>
-                  <a className="contact-links" href="#">
+                  <a
+                    href="https://maps.google.com/maps?ll=7.450925,80.63395&z=16&t=m&hl=en&gl=US&mapclient=embed&q=Alayaya%20Matale%20Sri%20Lanka"
+                    className="contact-links"
+                  >
                     <span>
                       <FooterLocationIocn />
                     </span>
-                    Riverside Building, County Hall, London SE1 7PB, United
-                    Kingdom
+                    Pakhtakor village, Mirzabad district, Syrdarya region,
+                    Uzbekistan 120903
                   </a>
-                  <a className="contact-links" href="#">
+                  <a href="tel:+998 97 733 56 05" className="contact-links">
                     <FooterPhoneIcon />
-                    451-484-5939
+                    +998 97 733 56 05
+                    <br />
+                    +998 97 588 56 05
                   </a>
+                </div>
+              </div>
+              <div className="quick-link">
+                <h2>Quick Links</h2>
+                <div className="quicks-links">
+                  <Link to="/sustainability">Sustainability</Link>
+                  <Link to="/blog">Blog</Link>
+                  <Link to="/about-us">About Us</Link>
+                  <Link to="/contact-us">Contact Us</Link>
+                </div>
+              </div>
+              <div className="more-link">
+                <h2>Services</h2>
+                <div className="more-links">
+                  <Link to="/company">Company</Link>
+                  <Link to="/development-programms">Development Programs</Link>
+                  <Link to="/education">Education</Link>
+                  <Link to="/volunteer">Volunteer & Internships</Link>
                 </div>
               </div>
               <div className="follow-us">
                 <h2 className="title">Follow Us</h2>
                 <div className="follow-us__icons">
                   <div className="icons-top">
-                    <a href="#" className="twiter">
+                    <a className="twiter">
                       <TwitterIcon />
                     </a>
-                    <a href="#" className="instagram">
+                    <a className="instagram">
                       <InstagramIcon />
                     </a>
                   </div>
                   <div className="icons-bottom">
-                    <a href="#" className="facebook">
+                    <a className="facebook">
                       <FaceBookIcon />
                     </a>
-                    <a href="#" className="youtube">
+                    <a className="youtube">
                       <YoutubeIcon />
                     </a>
                   </div>
@@ -97,12 +107,12 @@ function Footer() {
                   Copyright © 2025 Master Fruit . All Rights Reserved.
                 </div>
                 <div className="bottom-right-content">
-                  <a className="bottom-links" href="#">
+                  <Link to="/terms-of-services" className="bottom-links">
                     Terms & Conditions
-                  </a>
-                  <a className="bottom-links" href="#">
+                  </Link>
+                  <Link to="/privacy-policy" className="bottom-links">
                     Privacy Policy
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

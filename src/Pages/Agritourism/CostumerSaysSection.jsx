@@ -9,7 +9,7 @@ function CostumerSaysSection() {
       <div className="container">
         <div className="costumer-says-wrap">
           <div className="costumer-says-title">
-            <h1>What Our Customer Says</h1>
+            <h1>Customer feedback</h1>
             <div className="btns">
               <button className="left">
                 <FooterArrowIcon color="black" />

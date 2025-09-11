@@ -21,9 +21,14 @@
     }
 
     &__title {
-      font-size: 70px;
+      // font-size: 70px;
+      // text-align: center;
+      // font-weight: normal;
+
+      font-weight: 400;
+      font-size: 36px;
+      line-height: 120%;
       text-align: center;
-      font-weight: normal;
     }
   }
 
@@ -325,8 +330,8 @@
         padding: 60px 20px;
       }
 
-      .top,
-      .bottom {
+      .main-left-top,
+      .main-left-bottom {
         width: 550px;
         display: flex;
         flex-direction: column;
@@ -427,113 +432,6 @@
 
   .video-player {
     margin: 100px 0;
-  }
-
-  // FAQ.scss
-  .accordion-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 40px;
-  }
-
-  .accordion-title {
-    font-size: 32px;
-    font-weight: 600;
-    color: #232a42;
-    text-align: center;
-  }
-
-  .accordion-subtitle {
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 24px;
-    color: #525252;
-    text-align: center;
-    width: 60%;
-  }
-
-  .accordion {
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .accordion-item {
-    border-radius: 16px;
-    background: #fff;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-    overflow: hidden;
-    transition: all 0.3s ease;
-
-    // Ochilmagan holatdagi balandlik
-    min-height: 110px;
-    display: flex;
-    flex-direction: column;
-
-    &.active {
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-
-      .accordion-question {
-        background-color: $main-color;
-        color: white;
-
-        .accordion-icon {
-          color: white;
-        }
-      }
-    }
-  }
-
-  .accordion-question {
-    width: 100%;
-    min-height: 110px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px 25px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    text-align: left;
-    font-size: 24px;
-    font-weight: 500;
-    color: #2d4a3a;
-    transition: all 0.3s ease;
-  }
-
-  .accordion-icon {
-    transition: all 0.3s ease;
-    color: #2d4a3a;
-    flex-shrink: 0;
-  }
-
-  .accordion-item.active {
-    .accordion-icon {
-      transform: rotate(180deg);
-    }
-  }
-
-  .accordion-answer {
-    max-height: 0;
-    overflow: hidden;
-    transition: all 0.3s ease;
-
-    &.active {
-      background-color: $main-color;
-    }
-  }
-
-  .accordion-item.active .accordion-answer {
-    max-height: 500px;
-  }
-
-  .accordion-answer-content {
-    padding: 0 50px 20px 20px;
-    color: #fff;
-    font-weight: 400;
-    line-height: 24px;
-    font-size: 17px;
   }
 
   // Responsive design
